@@ -9,14 +9,9 @@
 ## Live Deployment
 
 ```
-Prototype URL:       https://bonus-thoth-chick-fil-b-2.vercel.app
-Benchmark API base:  https://bonus-thoth-chick-fil-b-2.vercel.app/api/v1
-Benchmark API key:   0813a6f42677f5136a994a61a007847e6c8854db97a4343ce17a7eca313b32d7
+Prototype URL:       https://project-thoth.vercel.app
+Benchmark API base:  https://project-thoth.vercel.app/api/v1
 ```
-
-> The legacy `project-thoth.vercel.app` URL points at Anuj's upstream deployment
-> and does not include the changes on this branch (taxonomy flatten, hybrid
-> retrieval, evaluator harness, guardrail, etc.). Use the bonus URL above.
 
 ---
 
@@ -217,7 +212,7 @@ npx dotenv -e .env.local -- tsx src/scripts/test-seed-db.ts
 After deploying or changing benchmark-facing API behavior, run the narrow E2E smoke before asking for a benchmark:
 
 ```bash
-API_BASE=https://bonus-thoth-chick-fil-b-2.vercel.app/api/v1 \
+API_BASE=https://project-thoth.vercel.app/api/v1 \
 BENCHMARK_API_KEY=your-key \
 npm run smoke:professor
 ```
