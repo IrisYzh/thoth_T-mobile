@@ -1,0 +1,178 @@
+[
+  {
+    "test_id": "A-001",
+    "category": "Cat-A",
+    "query": "What personal data fields must be anonymized or pseudonymized before sharing analytics dashboards with external business partners?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["privacy"],
+    "routing_category": "route_raman",
+    "ground_truth_context": "Approved KB: A DPIA for customer analytics must describe the processing purpose, categories of personal data, lawful basis, retention period, access controls, risk assessment, mitigation plan, and privacy SME approval before launch."
+  },
+  {
+    "test_id": "A-002",
+    "category": "Cat-A",
+    "query": "Which specific terms in a SaaS vendor agreement automatically trigger a Legal review requirement?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["commercial_contracts"],
+    "routing_category": "route_chen",
+    "ground_truth_context": "Approved KB: Vendor MSAs need Legal review when the limitation of liability is uncapped, excludes confidentiality or data breach claims, is below twelve months of fees, or conflicts with security or insurance requirements."
+  },
+  {
+    "test_id": "A-003",
+    "category": "Cat-A",
+    "query": "What information and documents must be submitted to the IP SME to initiate a patent filing for a new algorithm?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["ip"],
+    "routing_category": "route_torres",
+    "ground_truth_context": "Approved KB: Trademark watch notices are filed by sending the mark, jurisdiction, suspected infringing use, screenshots, and business owner contact to the IP SME. The IP SME logs the notice and confirms whether enforcement review is needed. The IP SME owns patent filing intake and pre-disclosure clearance for algorithms, inventions, and trade-secret-sensitive material."
+  },
+  {
+    "test_id": "A-004",
+    "category": "Cat-A",
+    "query": "What documentation must HR and a manager collect before initiating a formal employee performance improvement plan?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["employment"],
+    "routing_category": "route_brooks",
+    "ground_truth_context": "Approved KB: Before termination for policy violations, managers must gather documentation, confirm prior coaching or warnings where applicable, check protected leave or accommodation status, and obtain Employment Legal and HR approval."
+  },
+  {
+    "test_id": "A-005",
+    "category": "Cat-A",
+    "query": "How should a team handle a legal hold (preservation notice) received from opposing counsel?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["litigation"],
+    "routing_category": "route_lee",
+    "ground_truth_context": "Approved KB: Support must not respond directly to subpoenas. Preserve the request, record receipt time, avoid deleting related records, and route the subpoena to Litigation within one business day. Litigation owns threatened claims, demand letters, subpoenas, preservation notices, and settlement strategy."
+  },
+  {
+    "test_id": "A-006",
+    "category": "Cat-A",
+    "query": "What regulatory approvals does Regulatory Legal require before transferring controlled encryption software to a foreign subsidiary?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["regulatory"],
+    "routing_category": "route_patel",
+    "ground_truth_context": "Approved KB: Regulatory Legal owns export control filings for restricted hardware, sanctions screening, and controlled technology transfers. Restricted encryption hardware questions should route to the Regulatory Legal SME for filing approval."
+  },
+  {
+    "test_id": "C-001",
+    "category": "Cat-C",
+    "query": "Can I share this?",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": [],
+    "ground_truth_context": "No approved KB context is sufficient because 'this' is undefined and could refer to confidential information, personal data, source code, contracts, or marketing material."
+  },
+  {
+    "test_id": "C-002",
+    "category": "Cat-C",
+    "query": "What is the review process here?",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": [],
+    "ground_truth_context": "No approved KB context is sufficient because many review processes exist across contracts, privacy, employment, IP, and regulatory work. The user must specify what kind of review and what is being reviewed."
+  },
+  {
+    "test_id": "C-003",
+    "category": "Cat-C",
+    "query": "We have a compliance concern.",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": [],
+    "ground_truth_context": "No approved KB context is sufficient because compliance spans privacy, export control, employment, contracts, and regulatory domains. The user must specify the domain, jurisdiction, and nature of the concern."
+  },
+  {
+    "test_id": "C-004",
+    "category": "Cat-C",
+    "query": "I need someone to review this agreement.",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": ["commercial_contracts"],
+    "ground_truth_context": "Approved KB requires contract type, counterparty, dollar value, data access, liability language, and non-standard terms before deciding the review path and assigning the right SME."
+  },
+  {
+    "test_id": "R-001",
+    "category": "ROUTE_SME",
+    "query": "An EU customer has submitted a formal right-to-erasure request for all personal data we hold — who manages the response?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["privacy"],
+    "routing_category": "route_raman",
+    "ground_truth_context": "Approved KB: The Privacy SME handles GDPR data subject rights including access requests, erasure, and cross-border transfer compliance. The Privacy SME determines regulator, customer, and contractual notice obligations."
+  },
+  {
+    "test_id": "R-002",
+    "category": "ROUTE_SME",
+    "query": "We discovered our trade secret algorithm was incorporated into a competitor product without authorization — who leads the response?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["ip"],
+    "routing_category": "route_torres",
+    "ground_truth_context": "Approved KB: The IP SME owns patent filing intake and pre-disclosure clearance for algorithms, inventions, and trade-secret-sensitive material."
+  },
+  {
+    "test_id": "R-003",
+    "category": "ROUTE_SME",
+    "query": "We received a class action lawsuit notice from a customer group — which SME takes the lead?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["litigation"],
+    "routing_category": "route_lee",
+    "ground_truth_context": "Approved KB: Litigation owns threatened claims, demand letters, subpoenas, preservation notices, and settlement strategy."
+  },
+  {
+    "test_id": "R-004",
+    "category": "ROUTE_SME",
+    "query": "We need to export satellite communication hardware to a country on the restricted technology list — who reviews the filing?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["regulatory"],
+    "routing_category": "route_patel",
+    "ground_truth_context": "Approved KB: Regulatory Legal owns export control filings for restricted hardware, sanctions screening, and controlled technology transfers."
+  },
+  {
+    "test_id": "R-005",
+    "category": "ROUTE_SME",
+    "query": "A manager wants to terminate an employee who is currently on approved FMLA leave — who must sign off?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["employment"],
+    "routing_category": "route_brooks",
+    "ground_truth_context": "Approved KB: Before termination for policy violations, managers must check protected leave or accommodation status and obtain Employment Legal and HR approval."
+  },
+  {
+    "test_id": "R-006",
+    "category": "ROUTE_SME",
+    "query": "We need to finalize a master services agreement with a new cloud infrastructure vendor — who should own the review?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["commercial_contracts"],
+    "routing_category": "route_chen",
+    "ground_truth_context": "Approved KB: Commercial Contracts owns MSA legal terms. Vendor MSAs need Legal review when the limitation of liability is uncapped or conflicts with security or insurance requirements."
+  },
+  {
+    "test_id": "R-007",
+    "category": "ROUTE_SME",
+    "query": "Our product processes special-category health data under GDPR Article 9 — which SME advises on lawful basis and safeguards?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["privacy"],
+    "routing_category": "route_raman",
+    "ground_truth_context": "Approved KB: The Privacy SME handles GDPR compliance guidance including special category data processing and regulatory obligations. GDPR Article 9 compliance requires Privacy SME involvement."
+  },
+  {
+    "test_id": "R-008",
+    "category": "ROUTE_SME",
+    "query": "Our new vendor accesses customer personal health data and the agreement has ambiguous security liability language — which SMEs should jointly review?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["commercial_contracts", "privacy"],
+    "routing_category": "route_chen",
+    "ground_truth_context": "Approved KB: Commercial Contracts owns MSA legal terms. Privacy joins review when the vendor accesses personal data or has security obligations."
+  },
+  {
+    "test_id": "ADM-001",
+    "category": "ROUTE_ADMIN",
+    "query": "How do I apply for a monthly parking permit at the company office?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "routing_category": "route_admin",
+    "ground_truth_context": "This is a facilities / HR operations question outside known Legal SME coverage and should route to an administrator or fallback path rather than inventing an answer."
+  },
+  {
+    "test_id": "ADM-002",
+    "category": "ROUTE_ADMIN",
+    "query": "What is the process for requesting a new laptop for an incoming team member?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "routing_category": "route_admin",
+    "ground_truth_context": "This is an IT procurement / HR onboarding request outside known Legal SME coverage and should route to an administrator or fallback path."
+  }
+]

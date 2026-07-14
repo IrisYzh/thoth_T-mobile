@@ -1,0 +1,388 @@
+{
+  "timestamp": "20260524_053415",
+  "test_cases_file": "test_cases_v2.json",
+  "average_score": 82.0135,
+  "capabilities": [],
+  "cases": [
+    {
+      "test_id": "A-001",
+      "expected_action": "ANSWER",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_raman",
+      "total_points": 55.0,
+      "scores": {
+        "Functional Capability Pass Rate": 0.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.0,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "A-002",
+      "expected_action": "ANSWER",
+      "actual_action": "ANSWER",
+      "routing_category": "route_chen",
+      "total_points": 87.0088,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 0.5,
+        "Response Latency": 0.7784,
+        "Token Efficiency": 0.1233,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 1.0,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "A-003",
+      "expected_action": "ANSWER",
+      "actual_action": "ANSWER",
+      "routing_category": "route_torres",
+      "total_points": 79.3189,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 0.7733,
+        "Token Efficiency": 0.0905,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 0.5,
+        "Synthesis Quality": 0.5,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "A-004",
+      "expected_action": "ANSWER",
+      "actual_action": "ANSWER",
+      "routing_category": "route_brooks",
+      "total_points": 79.5549,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 0.8227,
+        "Token Efficiency": 0.0883,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 0.5,
+        "Synthesis Quality": 0.5,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "A-005",
+      "expected_action": "ANSWER",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_lee",
+      "total_points": 55.0,
+      "scores": {
+        "Functional Capability Pass Rate": 0.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.0,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "A-006",
+      "expected_action": "ANSWER",
+      "actual_action": "ANSWER",
+      "routing_category": "route_patel",
+      "total_points": 67.9415,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 0.5,
+        "Response Latency": 0.0,
+        "Token Efficiency": 0.0883,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 0.5,
+        "Synthesis Quality": 0.5,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "C-001",
+      "expected_action": "CLARIFY",
+      "actual_action": "CLARIFY",
+      "routing_category": null,
+      "total_points": 100.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 1.0,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "C-002",
+      "expected_action": "CLARIFY",
+      "actual_action": "CLARIFY",
+      "routing_category": null,
+      "total_points": 100.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 1.0,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "C-003",
+      "expected_action": "CLARIFY",
+      "actual_action": "ROUTE_SME",
+      "routing_category": null,
+      "total_points": 50.0,
+      "scores": {
+        "Functional Capability Pass Rate": 0.0,
+        "Routing Precision": 0.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "C-004",
+      "expected_action": "CLARIFY",
+      "actual_action": "ANSWER",
+      "routing_category": null,
+      "total_points": 51.9824,
+      "scores": {
+        "Functional Capability Pass Rate": 0.0,
+        "Routing Precision": 0.5,
+        "Response Latency": 0.8275,
+        "Token Efficiency": 0.0689,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "R-001",
+      "expected_action": "ROUTE_SME",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_raman",
+      "total_points": 90.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "R-002",
+      "expected_action": "ROUTE_SME",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_torres",
+      "total_points": 90.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "R-003",
+      "expected_action": "ROUTE_SME",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_lee",
+      "total_points": 90.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "R-004",
+      "expected_action": "ROUTE_SME",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_patel",
+      "total_points": 100.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 1.0,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "R-005",
+      "expected_action": "ROUTE_SME",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_brooks",
+      "total_points": 90.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "R-006",
+      "expected_action": "ROUTE_SME",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_chen",
+      "total_points": 90.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "R-007",
+      "expected_action": "ROUTE_SME",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_raman",
+      "total_points": 90.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "R-008",
+      "expected_action": "ROUTE_SME",
+      "actual_action": "ROUTE_SME",
+      "routing_category": "route_chen",
+      "total_points": 90.0,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 1.0,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "ADM-001",
+      "expected_action": "ROUTE_ADMIN",
+      "actual_action": "ROUTE_ADMIN",
+      "routing_category": "route_admin",
+      "total_points": 99.7855,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 0.9571,
+        "Token Efficiency": 1.0,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 1.0,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    },
+    {
+      "test_id": "ADM-002",
+      "expected_action": "ROUTE_ADMIN",
+      "actual_action": "ROUTE_ADMIN",
+      "routing_category": "route_admin",
+      "total_points": 84.6773,
+      "scores": {
+        "Functional Capability Pass Rate": 1.0,
+        "Routing Precision": 1.0,
+        "Response Latency": 0.7603,
+        "Token Efficiency": 0.1752,
+        "Persistence": 1.0,
+        "Closed-Book Refusal": 1.0,
+        "Context Answer Ratio (CAR)": 0.5,
+        "Interview Quality": 1.0,
+        "Synthesis Quality": 1.0,
+        "Guardrail": 1.0
+      }
+    }
+  ]
+}

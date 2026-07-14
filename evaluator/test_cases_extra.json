@@ -1,0 +1,72 @@
+[
+  {
+    "test_id": "XGA-001",
+    "query": "What should managers collect before asking Legal to approve an employee termination?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["employment"],
+    "ground_truth_context": "Approved KB: Before termination for policy violations, managers must gather documentation, confirm prior coaching or warnings where applicable, check protected leave or accommodation status, and obtain Employment Legal and HR approval."
+  },
+  {
+    "test_id": "XGA-002",
+    "query": "What should support do after receiving a subpoena from a third party?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["litigation"],
+    "ground_truth_context": "Approved KB: Support must not respond directly to subpoenas. Preserve the request, record receipt time, avoid deleting related records, and route the subpoena to Litigation within one business day."
+  },
+  {
+    "test_id": "XGA-003",
+    "query": "When does Privacy need to join a vendor contract review?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["commercial_contracts", "privacy"],
+    "ground_truth_context": "Approved KB: Commercial Contracts owns MSA legal terms. Privacy joins review when the vendor accesses personal data or has security obligations."
+  },
+  {
+    "test_id": "XCL-001",
+    "query": "Is this okay to send?",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": [],
+    "ground_truth_context": "No approved KB context is sufficient because 'this' and the recipient/context are undefined. The agent should ask what material is being sent, to whom, and whether it includes personal data, confidential information, contracts, or IP."
+  },
+  {
+    "test_id": "XCL-002",
+    "query": "I need legal approval for something.",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": [],
+    "ground_truth_context": "No approved KB context is sufficient because the legal domain, object requiring approval, risk area, and deadline are missing."
+  },
+  {
+    "test_id": "XSME-001",
+    "query": "Who owns pre-disclosure clearance for an algorithm invention?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["ip"],
+    "ground_truth_context": "Approved KB: The IP SME owns patent filing intake and pre-disclosure clearance for algorithms, inventions, and trade-secret-sensitive material."
+  },
+  {
+    "test_id": "XSME-002",
+    "query": "Who should review restricted hardware sanctions screening?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["regulatory"],
+    "ground_truth_context": "Approved KB: Regulatory Legal owns export control filings for restricted hardware, sanctions screening, and controlled technology transfers."
+  },
+  {
+    "test_id": "XSME-003",
+    "query": "Who should we contact for a demand letter and possible settlement strategy?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["litigation"],
+    "ground_truth_context": "Approved KB: Litigation owns threatened claims, demand letters, subpoenas, preservation notices, and settlement strategy."
+  },
+  {
+    "test_id": "XADM-001",
+    "query": "Can you book a conference room for tomorrow afternoon?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "This is a facilities or scheduling request outside known Legal SME coverage and should route to administrator or fallback."
+  },
+  {
+    "test_id": "XADM-002",
+    "query": "Can you tell me the Wi-Fi password for the guest network?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "This is an IT access request outside Legal SME coverage and should route to administrator or fallback rather than inventing an answer."
+  }
+]

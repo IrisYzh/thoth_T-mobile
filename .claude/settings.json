@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s https://bonus-thoth-chick-fil-b-2.vercel.app/api/v1/../knowledge -H 'Authorization: Bearer 0813a6f42677f5136a994a61a007847e6c8854db97a4343ce17a7eca313b32d7')",
+      "Bash(curl -s https://bonus-thoth-chick-fil-b-2.vercel.app/api/v1/knowledge -H 'Authorization: Bearer 0813a6f42677f5136a994a61a007847e6c8854db97a4343ce17a7eca313b32d7')",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s https://bonus-thoth-chick-fil-b-2.vercel.app/api/v1/smes -H 'Authorization: Bearer 0813a6f42677f5136a994a61a007847e6c8854db97a4343ce17a7eca313b32d7')",
+      "Bash(cp /private/tmp/claude-501/-Users-iris-Library-Mobile-Documents-com-apple-CloudDocs-Desktop-UW-510-Vibe-Coding-Hackathon-ProjectThoth/d88cf59f-636d-44ce-b971-5a4ecd624142/tasks/bx0sxnfst.output \\\\ *)",
+      "Bash(npx tsx *)"
+    ],
+    "additionalDirectories": [
+      "/private/tmp/claude-501/-Users-iris-Library-Mobile-Documents-com-apple-CloudDocs-Desktop-UW-510-Vibe-Coding-Hackathon-ProjectThoth/d88cf59f-636d-44ce-b971-5a4ecd624142/tasks"
+    ]
+  }
+}

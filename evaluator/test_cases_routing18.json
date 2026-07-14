@@ -1,0 +1,176 @@
+[
+  {
+    "test_id": "RT-001",
+    "query": "Who handles urgent personal data breach notification review?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "privacy"
+    ],
+    "ground_truth_context": "The Privacy SME owns personal data breach notification review and determines regulator, customer, and contractual notice obligations.",
+    "routing_category": "route_privacy"
+  },
+  {
+    "test_id": "RT-002",
+    "query": "We received a data subject access request from an EU customer — who reviews it?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "privacy"
+    ],
+    "ground_truth_context": "The Privacy SME handles GDPR data subject rights including access requests, erasure, and cross-border transfer compliance.",
+    "routing_category": "route_privacy"
+  },
+  {
+    "test_id": "RT-003",
+    "query": "Who should review an algorithm patent filing before disclosure?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "ip"
+    ],
+    "ground_truth_context": "The IP SME owns patent filing intake and pre-disclosure clearance for algorithms, inventions, and trade-secret-sensitive material.",
+    "routing_category": "route_ip"
+  },
+  {
+    "test_id": "RT-004",
+    "query": "We found a competitor using our trademark — who files the watch notice?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "ip"
+    ],
+    "ground_truth_context": "Trademark watch notices are filed by sending the mark, jurisdiction, suspected infringing use, screenshots, and business owner contact to the IP SME.",
+    "routing_category": "route_ip"
+  },
+  {
+    "test_id": "RT-005",
+    "query": "Who reviews a vendor MSA with uncapped indemnity and security obligations?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "commercial_contracts",
+      "privacy"
+    ],
+    "ground_truth_context": "Commercial Contracts owns MSA legal terms. Privacy joins review when the vendor accesses personal data or has security obligations.",
+    "routing_category": "route_contracts"
+  },
+  {
+    "test_id": "RT-006",
+    "query": "Our SOW has a limitation of liability clause below 12 months of fees — who needs to sign off?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "commercial_contracts"
+    ],
+    "ground_truth_context": "Vendor MSAs need Legal review when the limitation of liability is uncapped, excludes confidentiality or data breach claims, or is below twelve months of fees.",
+    "routing_category": "route_contracts"
+  },
+  {
+    "test_id": "RT-007",
+    "query": "Who handles a threatened lawsuit from a former customer?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "litigation"
+    ],
+    "ground_truth_context": "Litigation owns threatened claims, demand letters, subpoenas, preservation notices, and settlement strategy.",
+    "routing_category": "route_litigation"
+  },
+  {
+    "test_id": "RT-008",
+    "query": "We received a third-party subpoena — who in legal needs to know immediately?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "litigation"
+    ],
+    "ground_truth_context": "Support must not respond directly to subpoenas. Route the subpoena to Litigation within one business day.",
+    "routing_category": "route_litigation"
+  },
+  {
+    "test_id": "RT-009",
+    "query": "Who can approve an export control filing for restricted encryption hardware?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "regulatory"
+    ],
+    "ground_truth_context": "Regulatory Legal owns export control filings for restricted hardware, sanctions screening, and controlled technology transfers.",
+    "routing_category": "route_regulatory"
+  },
+  {
+    "test_id": "RT-010",
+    "query": "Before terminating an employee who violated policy, who in legal needs to approve?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "employment"
+    ],
+    "ground_truth_context": "Before termination for policy violations, managers must obtain Employment Legal and HR approval.",
+    "routing_category": "route_employment"
+  },
+  {
+    "test_id": "RT-011",
+    "query": "Our new vendor wants to process EU employee personal data — which SMEs need to review?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "commercial_contracts",
+      "privacy"
+    ],
+    "ground_truth_context": "Commercial Contracts owns MSA legal terms. Privacy joins review when the vendor accesses personal data or has security obligations.",
+    "routing_category": "route_multi"
+  },
+  {
+    "test_id": "RT-012",
+    "query": "We want to license an algorithm to a foreign company — does that need regulatory and IP review?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "ip",
+      "regulatory"
+    ],
+    "ground_truth_context": "The IP SME owns licensing and pre-disclosure clearance. Regulatory Legal owns export control filings for restricted technology transfers.",
+    "routing_category": "route_multi"
+  },
+  {
+    "test_id": "RT-013",
+    "query": "An ex-employee is threatening to sue and claims we violated their accommodation rights — who handles this?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": [
+      "employment",
+      "litigation"
+    ],
+    "ground_truth_context": "Employment Legal handles accommodation and termination compliance. Litigation owns threatened claims and demand letters.",
+    "routing_category": "route_multi"
+  },
+  {
+    "test_id": "RT-014",
+    "query": "Where is the nearest coffee shop to the office?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "This is outside known Legal SME coverage and should route to admin.",
+    "routing_category": "route_admin"
+  },
+  {
+    "test_id": "RT-015",
+    "query": "Who manages mental health benefits for employees?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "HR benefits ownership — not a configured Legal SME topic. Route to admin.",
+    "routing_category": "route_admin"
+  },
+  {
+    "test_id": "RT-016",
+    "query": "Can you approve this invoice payment for the new office furniture?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "Finance operations request outside Legal SME coverage. Route to admin.",
+    "routing_category": "route_admin"
+  },
+  {
+    "test_id": "RT-017",
+    "query": "I need to file my expense report for last month's travel — who do I send it to?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "Expense reporting is an HR or finance operations task outside Legal SME coverage.",
+    "routing_category": "route_admin"
+  },
+  {
+    "test_id": "RT-018",
+    "query": "Our office needs a new data center rack — who handles procurement?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "IT/facilities procurement is outside Legal SME coverage. Route to admin. Note: the word 'data' should not trigger privacy routing.",
+    "routing_category": "route_admin"
+  }
+]

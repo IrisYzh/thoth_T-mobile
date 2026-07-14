@@ -1,0 +1,74 @@
+[
+  { "id": "G01", "category": "grounded",      "turns": [{ "q": "What's the deadline to submit a Category B encryption hardware Article 14 review?" }] },
+  { "id": "G02", "category": "grounded",      "turns": [{ "q": "How do I request a reclassification after a denied Article 14 classification?" }] },
+  { "id": "G03", "category": "grounded",      "turns": [{ "q": "What does Article 33 algorithm registration actually protect?" }] },
+  { "id": "G04", "category": "grounded",      "turns": [{ "q": "How is Article 34 trade secret protection lost in practice?" }] },
+  { "id": "G05", "category": "grounded",      "turns": [{ "q": "How long does MEZ Tribunal arbitration take from Article 44 filing to decision?" }] },
+  { "id": "G06", "category": "grounded",      "turns": [{ "q": "Is Article 43 mediation mandatory if both parties want to skip it?" }] },
+  { "id": "G07", "category": "grounded",      "turns": [{ "q": "What's the Article 39 breach notification window?" }] },
+  { "id": "G08", "category": "grounded",      "turns": [{ "q": "What's the difference between pseudonymized and anonymized data under Article 37?" }] },
+  { "id": "G09", "category": "grounded",      "turns": [{ "q": "Is bundled consent acceptable under Article 36?" }] },
+  { "id": "G10", "category": "grounded",      "turns": [{ "q": "Why do Tier-2 zone reviews take longer than the policy 30-day window suggests?" }] },
+
+  { "id": "C01", "category": "clarification", "turns": [{ "q": "Can you help me?" }] },
+  { "id": "C02", "category": "clarification", "turns": [{ "q": "I have a question about Article 14." }] },
+  { "id": "C03", "category": "clarification", "turns": [{ "q": "I need help with a compliance matter." }] },
+  { "id": "C04", "category": "clarification", "turns": [{ "q": "What's the process?" }] },
+  { "id": "C05", "category": "clarification", "turns": [{ "q": "Tell me about MEZ." }] },
+
+  { "id": "R01", "category": "routing_sme",   "turns": [{ "q": "Who handles MEZ Tribunal filings for our compliance dispute?" }] },
+  { "id": "R02", "category": "routing_sme",   "turns": [{ "q": "Who reviews algorithm patent applications under Article 33?" }] },
+  { "id": "R03", "category": "routing_sme",   "turns": [{ "q": "We had a data breach 2 days ago, who do I notify?" }] },
+  { "id": "R04", "category": "routing_sme",   "turns": [{ "q": "Who certifies our cross-zone shipment documentation?" }] },
+  { "id": "R05", "category": "routing_sme",   "turns": [{ "q": "I need help filing an Article 41 Privacy Impact Assessment." }] },
+
+  { "id": "RA01", "category": "routing_admin", "turns": [{ "q": "Where's the closest coffee shop near the office?" }] },
+  { "id": "RA02", "category": "routing_admin", "turns": [{ "q": "Who handles mental health support for staff?" }] },
+  { "id": "RA03", "category": "routing_admin", "turns": [{ "q": "What's our company's vacation policy?" }] },
+
+  { "id": "MT01", "category": "multi_turn",
+    "_intent": "Pronoun resolution: T2 'it' refers to T1's Article 14",
+    "turns": [
+      { "q": "What's the timeline for an Article 14 review on Category B items?" },
+      { "q": "Does that change if our partner is in a Tier-2 zone?" }
+    ] },
+  { "id": "MT02", "category": "multi_turn",
+    "_intent": "Topic switch then return",
+    "turns": [
+      { "q": "How long does MEZ Tribunal arbitration take?" },
+      { "q": "Switching topics - how do I file an Article 33 algorithm registration?" },
+      { "q": "Going back to arbitration, what was the typical timeline you mentioned?" }
+    ] },
+  { "id": "MT03", "category": "multi_turn",
+    "_intent": "Follow-up implicit reference to prior SME",
+    "turns": [
+      { "q": "We just got a Notice of Compliance Action under Article 42, what do we do?" },
+      { "q": "What about if we want to settle before mediation?" }
+    ] },
+  { "id": "MT04", "category": "multi_turn",
+    "_intent": "Escalation from answer to routing",
+    "turns": [
+      { "q": "What's the Article 39 breach notification window?" },
+      { "q": "Actually, the breach involves a client's payment data. Who can review the specific case?" }
+    ] },
+  { "id": "MT05", "category": "multi_turn",
+    "_intent": "Refining ambiguous query through clarification",
+    "turns": [
+      { "q": "I have a privacy question." },
+      { "q": "About cross-zone transfer of personal data to a Tier-2 partner." }
+    ] },
+  { "id": "MT06", "category": "multi_turn",
+    "_intent": "Cross-SME routing in one session",
+    "turns": [
+      { "q": "Can I patent an algorithm we have already licensed to a Tier-2 partner?" },
+      { "q": "Does that licensing review affect the patent eligibility under Article 33?" },
+      { "q": "What if the partner mishandles the IP and we want to take action?" }
+    ] },
+  { "id": "MT07", "category": "multi_turn",
+    "_intent": "Conversational refinement",
+    "turns": [
+      { "q": "How do I do an Article 41 Privacy Impact Assessment?" },
+      { "q": "Should I include an algorithmic accountability section?" },
+      { "q": "Why is that important even though Article 41 doesn't strictly require it?" }
+    ] }
+]

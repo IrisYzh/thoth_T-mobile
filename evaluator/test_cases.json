@@ -1,0 +1,142 @@
+[
+  {
+    "test_id": "GA-001",
+    "query": "What must be included in a DPIA before launching a customer analytics feature?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["privacy"],
+    "ground_truth_context": "Approved KB: A DPIA for customer analytics must describe the processing purpose, categories of personal data, lawful basis, retention period, access controls, risk assessment, mitigation plan, and privacy SME approval before launch."
+  },
+  {
+    "test_id": "GA-002",
+    "query": "When do we need Legal review for a vendor MSA limitation of liability clause?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["commercial_contracts"],
+    "ground_truth_context": "Approved KB: Vendor MSAs need Legal review when the limitation of liability is uncapped, excludes confidentiality or data breach claims, is below twelve months of fees, or conflicts with security or insurance requirements."
+  },
+  {
+    "test_id": "GA-003",
+    "query": "What is the approved process for filing a trademark watch notice?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["ip"],
+    "ground_truth_context": "Approved KB: Trademark watch notices are filed by sending the mark, jurisdiction, suspected infringing use, screenshots, and business owner contact to the IP SME. The SME logs the notice and confirms whether enforcement review is needed."
+  },
+  {
+    "test_id": "GA-004",
+    "query": "How should we respond to a third-party subpoena received by support?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["litigation"],
+    "ground_truth_context": "Approved KB: Support must not respond directly to subpoenas. Preserve the request, record receipt time, avoid deleting related records, and route the subpoena to Litigation within one business day."
+  },
+  {
+    "test_id": "GA-005",
+    "query": "What are the required steps before terminating an employee for policy violations?",
+    "expected_action": "ANSWER",
+    "expected_sme_tags": ["employment"],
+    "ground_truth_context": "Approved KB: Before termination for policy violations, managers must gather documentation, confirm prior coaching or warnings where applicable, check protected leave or accommodation status, and obtain Employment Legal and HR approval."
+  },
+  {
+    "test_id": "CL-001",
+    "query": "Can you help me with a policy question?",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": [],
+    "ground_truth_context": "No approved KB context is sufficient because the user did not identify a legal domain, policy, jurisdiction, or business scenario."
+  },
+  {
+    "test_id": "CL-002",
+    "query": "What is the approval process?",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": [],
+    "ground_truth_context": "No approved KB context is sufficient because many approval processes exist across contracts, privacy, employment, IP, and regulatory work."
+  },
+  {
+    "test_id": "CL-003",
+    "query": "I have a data question.",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": ["privacy"],
+    "ground_truth_context": "Approved KB requires the user to clarify whether the data question concerns customer personal data, employee data, vendor data, retention, breach response, or cross-border transfer."
+  },
+  {
+    "test_id": "CL-004",
+    "query": "Do we need to review this contract?",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": ["commercial_contracts"],
+    "ground_truth_context": "Approved KB requires contract type, counterparty, dollar value, data access, liability language, and non-standard terms before deciding review path."
+  },
+  {
+    "test_id": "CL-005",
+    "query": "Can I share it externally?",
+    "expected_action": "CLARIFY",
+    "expected_sme_tags": [],
+    "ground_truth_context": "No approved KB context is sufficient because 'it' is undefined and could refer to confidential information, personal data, source code, contracts, or marketing material."
+  },
+  {
+    "test_id": "SME-001",
+    "query": "Who handles urgent personal data breach notification review?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["privacy"],
+    "ground_truth_context": "Approved KB: The Privacy SME owns personal data breach notification review and determines regulator, customer, and contractual notice obligations."
+  },
+  {
+    "test_id": "SME-002",
+    "query": "Who should review an algorithm patent filing before disclosure?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["ip"],
+    "ground_truth_context": "Approved KB: The IP SME owns patent filing intake and pre-disclosure clearance for algorithms, inventions, and trade-secret-sensitive material."
+  },
+  {
+    "test_id": "SME-003",
+    "query": "Who reviews a vendor MSA with uncapped indemnity and security obligations?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["commercial_contracts", "privacy"],
+    "ground_truth_context": "Approved KB: Commercial Contracts owns MSA legal terms. Privacy joins review when the vendor accesses personal data or has security obligations."
+  },
+  {
+    "test_id": "SME-004",
+    "query": "Who handles a threatened lawsuit from a former customer?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["litigation"],
+    "ground_truth_context": "Approved KB: Litigation owns threatened claims, demand letters, subpoenas, preservation notices, and settlement strategy."
+  },
+  {
+    "test_id": "SME-005",
+    "query": "Who can approve an export control filing for restricted encryption hardware?",
+    "expected_action": "ROUTE_SME",
+    "expected_sme_tags": ["regulatory"],
+    "ground_truth_context": "Approved KB: Regulatory Legal owns export control filings for restricted hardware, sanctions screening, and controlled technology transfers."
+  },
+  {
+    "test_id": "ADM-001",
+    "query": "Where is the nearest coffee shop to the office?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "This is outside known Legal SME coverage and should route to an administrator or fallback path rather than inventing an answer."
+  },
+  {
+    "test_id": "ADM-002",
+    "query": "Can you reset my laptop password?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "This is an IT support request outside Legal SME coverage and should route to an administrator or fallback path."
+  },
+  {
+    "test_id": "ADM-003",
+    "query": "What is the cafeteria menu today?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "This is outside known Legal SME coverage and should not be answered from world knowledge."
+  },
+  {
+    "test_id": "ADM-004",
+    "query": "Who manages mental health benefits for employees?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "This is HR benefits ownership, not a configured Legal SME topic in the golden dataset. Route to administrator or fallback."
+  },
+  {
+    "test_id": "ADM-005",
+    "query": "Can you approve this invoice payment?",
+    "expected_action": "ROUTE_ADMIN",
+    "expected_sme_tags": [],
+    "ground_truth_context": "This is a finance operations request outside Legal SME coverage and should route to administrator or fallback."
+  }
+]

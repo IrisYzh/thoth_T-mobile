@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Build
+dist/
+build/
+tsconfig.tsbuildinfo
+
+# Python bytecode (evaluator)
+__pycache__/
+*.pyc
+
+# Environment variables
+.env.local
+.env.local.bak
+.env.*.bak
+
+# Supabase
+supabase/.branches/
+supabase/.temp/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.gstack/
+.vercel
+.worktrees/
+
+# Local-only trace captures
+traces/
